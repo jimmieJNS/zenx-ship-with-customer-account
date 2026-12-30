@@ -58,3 +58,8 @@
 - Settings include separate parcel and freight carrier lists; an **Other carrier**
   free-text choice is always offered.
 - Uninstall keeps saved accounts; drop the `zenx_ship_accounts` tables manually to remove them.
+
+
+## v1.1.10 (2026-12-30)
+
+- Direct-access guards: opening a plugin PHP file by its web address now shows "Illegal Access" instead of a server error.

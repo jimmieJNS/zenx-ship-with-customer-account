@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Ship With Customer Account observer: My Shipping Accounts link
  * in My Account, and snapshotting the chosen carrier account onto the

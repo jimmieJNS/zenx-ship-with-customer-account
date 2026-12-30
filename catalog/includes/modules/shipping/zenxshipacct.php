@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Ship With Customer Account shipping method.
  * Offers the logged-in customer's saved carrier accounts (UPS/FedEx/DHL

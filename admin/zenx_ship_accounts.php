@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * zenX Ship With Customer Account — admin.
  * Tabs: Accounts (approve/disable/delete), Orders (accounts billed),
@@ -107,7 +108,7 @@ body.zenx-dark .zsa-status-disabled{background:#4a2020;color:#ff9b94}
 <body>
 <?php require(DIR_WS_INCLUDES . 'header.php'); ?>
 <div class="container-fluid zsa-admin">
-<h1>zenX Ship With Customer Account<span class="zsa-version">v1.1.9</span></h1>
+<h1>zenX Ship With Customer Account<span class="zsa-version">v1.1.10</span></h1>
 <p class="zsa-subtitle">Customers ship on their own UPS, FedEx or DHL account — approve accounts here, and see which account each order billed.</p>
 <?php if ($notice !== '') { ?><div class="alert alert-success"><?php echo $e($notice); ?></div><?php } ?>
 <nav class="zsa-tabs" aria-label="Ship with customer account tabs">

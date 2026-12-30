@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Ship With Customer Account manager.
  * Customers save their own carrier (UPS/FedEx/DHL by default) shipping

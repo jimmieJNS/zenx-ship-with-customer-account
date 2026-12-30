@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /** zenX Ship With Customer Account — My Shipping Accounts template. */
 $e = static fn($v) => ZenxShipAccountManager::e($v);
 $edit = $zenxShipEdit ?? [];
